@@ -1,0 +1,34 @@
+{
+  "usuarios": [
+    {
+      "numero_colegio": "A",
+      "nombre_completo": "Juan",
+      "tipo_usuario": "TIPO-01",
+      "departamento": "DEP-MED"
+    },
+    {
+      "numero_colegio": "B",
+      "nombre_completo": "Luis",
+      "tipo_usuario": "TIPO-02",
+      "departamento": "DEP-CIR"
+    },
+    {
+      "numero_colegio": "C",
+      "nombre_completo": "Ana",
+      "tipo_usuario": "TIPO-04",
+      "departamento": "DEP-LAB"
+    }
+  ],
+  "relaciones": [
+    {
+      "solicitante": "A",
+      "receptor": "B",
+      "estado": "ACTIVA"
+    },
+    {
+      "solicitante": "B",
+      "receptor": "C",
+      "estado": "ACTIVA"
+    }
+  ]
+}
